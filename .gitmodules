@@ -1,0 +1,18 @@
+[submodule "dwm"]
+	path = dwm
+	url = git@github.com:waytohill/dwm.git
+[submodule "dmenu"]
+	path = dmenu
+	url = git@github.com:waytohill/dmenu.git
+[submodule "surf"]
+	path = surf
+	url = git@github.com:waytohill/surf.git
+[submodule "st"]
+	path = st
+	url = git@github.com:waytohill/st.git
+[submodule "slock"]
+	path = slock
+	url = git@github.com:waytohill/slock.git
+[submodule "slstatus"]
+	path = slstatus
+	url = git@github.com:waytohill/slstatus.git
